@@ -41,6 +41,10 @@ pointerne gælder også for jer:
 
 ## Læs nedenstående før undervisningen
 
+Genlæs [Scrum i Delfinen](../../projekter/delfinen/scrum.md) og tag også et kig på beskrivelserne af Sprint
+Planning, Sprint Review og Sprint Retrospective i [The Scrum Guide](https://scrumguides.org/scrum-guide.html)
+([dansk udgave som pdf](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Danish.pdf))
+
 ---
 
 ### Tre møder, tre spørgsmål
