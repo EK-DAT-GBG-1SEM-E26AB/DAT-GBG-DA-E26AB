@@ -570,7 +570,7 @@
   <td><a href="51/02_tir_2026-12-15/README.md">Tirsdag 15-12-2026</a></td>
   <td>Prøveeksamen</td>
   <td>TOG/MANY</td>
-  <td></td>
+  <td>B: Underviser online, tutor er i lokalet</td>
 </tr>
 <tr>
   <td></td>
